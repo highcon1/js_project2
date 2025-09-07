@@ -1,5 +1,5 @@
-//string manipulation functions
-//reverse a string
+// string manipulation functions
+// reverse a string
 function reverse_string(str) {
     str = str.split("")
     str_rv = []
@@ -13,7 +13,7 @@ function reverse_string(str) {
 let st = prompt("Enter the string you want to reverse:")
 console.log(reverse_string(st))
 
-//Count characters
+// determine the legth of a string by counting its characters
 function countChar(str) {
     str = str.split("")
     let count = 0
@@ -27,7 +27,23 @@ function countChar(str) {
 let stg = prompt("Please enter the text:")
 console.log(countChar(stg))
 
-//capitalize every word
+// another way to determine the length of a string or an array
+// without using length()
+function len(str) {
+    let i = 0; let count = 0;
+    while (i >= 0) {
+        if (str[i] === undefined) {
+            break;
+        }
+        count++;
+        i++;
+    }
+    return count;
+}
+
+console.log(len("emmanuel"))
+
+// capitalize every word in a sentence
 function capWords(str) {
     str = str.split("")
     let capWord = []
@@ -49,8 +65,21 @@ function capWords(str) {
 let str = prompt("Enter your sentence:")
 console.log(capWords(str))
 
-//Array Functions
-//find the minimum and maximum value of an array of numbers
+// another method of capitalizing each word in a sentence
+function capWord(a) {
+    a = a.split(" ");
+    let d = []
+    for (let i = 0; i < a.length; i++) {
+        let c = a[i];
+        d.push(c[0].toUpperCase() + c.slice(1))
+    }
+    return d.join(" ")
+}
+
+console.log(capWord(a))
+
+// Array Functions
+// find the minimum and maximum value of an array of numbers
 function minMax(arr) {
     let min = arr[0]; let max = arr[0]; let i = 1;
     while (i < arr.length) {
@@ -66,7 +95,7 @@ function minMax(arr) {
 
 console.log(minMax([3,5,2]));
 
-//sum of an Array
+// sum of an Array
 function arrsum(arr) {
     let sum = arr[0];
     for (let i = 1; i < arr.length; i++) {
@@ -77,8 +106,8 @@ function arrsum(arr) {
 
 console.log(arrsum([2, 3, -5]))
 
-//Mathematical Functions
-//factorial function
+// Mathematical Functions
+// factorial function
 function factorial(num) {
     let result = 1;
     while (num > 1) {
@@ -90,7 +119,7 @@ function factorial(num) {
 
 console.log(factorial(5))
 
-//Prime Numbers
+// Prime Numbers
 function isPrime(num) {
     let result;
     if (num <= 1) {
@@ -111,7 +140,7 @@ function isPrime(num) {
 
 console.log(isPrime(22))
 
-//fibonacci sequence
+// a function to print fibonacci sequence up to the nth
 function fibonacci(num) {
     let result = [];
     if (num <= 0) { result = []; } else if (num === 1) { result = [0]; } else {
@@ -125,7 +154,7 @@ function fibonacci(num) {
 
 console.log(fibonacci(6))
 
-//Filter Array
+// a function to filter an array based on a condition
 function arrFilter(arr, str_arg, arg) {
     function fil_param(a) {
         let result;
